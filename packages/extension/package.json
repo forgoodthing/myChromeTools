@@ -10,6 +10,7 @@
     "@recorder/shared": "0.0.1"
   },
   "devDependencies": {
+    "jsdom": "^26.1.0",
     "typescript": "^5.9.2",
     "vite": "^7.1.7",
     "vitest": "^3.2.4"
