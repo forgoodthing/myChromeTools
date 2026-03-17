@@ -42,7 +42,14 @@ export function createBackgroundController(deps: {
       session.status = "stopped";
       session.endedAt = new Date().toISOString();
 
-      return deps.exportSession(session);
+      try {
+        return await deps.exportSession(session);
+      } catch {
+        return {
+          status: "export_failed",
+          session,
+        };
+      }
     },
   };
 }
