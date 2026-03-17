@@ -1,0 +1,24 @@
+[data-recorder-toolbar] {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483647;
+}
+
+.recorder-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.24);
+}
+
+.recorder-toolbar button {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: #fff;
+  background: #2563eb;
+  cursor: pointer;
+}

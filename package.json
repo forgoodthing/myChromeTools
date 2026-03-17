@@ -1,0 +1,13 @@
+{
+  "name": "browser-step-recorder",
+  "private": true,
+  "workspaces": [
+    "packages/shared",
+    "packages/extension",
+    "packages/helper"
+  ],
+  "scripts": {
+    "build": "npm run build -w @recorder/shared && npm run build -w @recorder/extension && npm run build -w @recorder/helper",
+    "test": "npm run test -ws"
+  }
+}
